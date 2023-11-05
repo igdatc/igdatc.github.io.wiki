@@ -2,17 +2,26 @@
 
 This project is served through [Github Pages](https://pages.github.com/).
 
-## 1. Install [RVM](https://rvm.io/)
+## 1. Install RVM
+
+Detailed instructions here: [RVM](https://rvm.io/).
 
 ## 2. Install Ruby 2.7.4
 
-* Github pages uses 2.7.4
-* Other dependencies listed [Github Pages](https://pages.github.com/versions/)
-* `$ rvm install 2.7.4`
+Github pages uses 2.7.4. Other dependencies will be installed later. Versions of all dependencies can be found here: [Github Pages Versions](https://pages.github.com/versions/). 
+
+```
+$ rvm install 2.7.4
+```
+
 
 ## 3. Pull code from Github
-* Install git if not already installed.
-* Clone the project: `clone git@github.com:igdatc/igdatc.github.io.git`
+
+Install git if not already installed. [git downloads](https://git-scm.com/downloads)
+
+```
+git clone git@github.com:igdatc/igdatc.github.io.git
+```
 
 ## 4. Install project dependencies
 
@@ -22,7 +31,9 @@ $ bundle install
 ```
 
 ## Run the project
-`$ jekyll serve`
+```
+$ jekyll serve
+```
 
 ## 5. Troubleshooting Ruby install
 
