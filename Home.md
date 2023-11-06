@@ -1,1 +1,4 @@
-Welcome to the igdatc.github.io wiki!
+### Links
+
+* [[Local Dev Setup|local-dev-setup]]
+* [[Redirects|redirects]]
